@@ -1,0 +1,17 @@
+{
+  "name": "com.rompdigital.tether",
+  "version": "0.1.0",
+  "description": "Keeps a DaVinci Resolve project's media inside the project's media location.",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/",
+    "coverage": "node --test --experimental-test-coverage test/",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "electron": "36.3.2",
+    "eslint": "^9.0.0"
+  }
+}

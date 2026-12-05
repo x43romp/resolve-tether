@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BlackmagicDesign>
+    <Plugin>
+        <Id>com.rompdigital.tether</Id>
+        <Name>Tether</Name>
+        <Version>0.1</Version>
+        <Description>Copies a project's outside media into the project's media location and relinks the clips.</Description>
+        <FilePath>main.js</FilePath>
+    </Plugin>
+</BlackmagicDesign>
